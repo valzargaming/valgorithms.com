@@ -1,5 +1,5 @@
 {
-    "generated": "2027-01-01T23:11:38Z",
+    "generated": "2027-01-02T14:25:26Z",
     "projects": {
         "civ13": {
             "release": {
@@ -13,8 +13,8 @@
         },
         "discordphp": {
             "release": {
-                "version": "v10.79.3",
-                "time": "2026-12-26T09:16:15+00:00",
+                "version": "v10.79.4",
+                "time": "2027-01-02T00:39:08+00:00",
                 "url": "https://packagist.org/packages/team-reflex/discord-php"
             },
             "compatibility": {
@@ -28,8 +28,8 @@
         },
         "discordphp-http": {
             "release": {
-                "version": "v10.9.12",
-                "time": "2026-12-23T00:46:47+00:00",
+                "version": "v10.9.13",
+                "time": "2027-01-02T00:15:27+00:00",
                 "url": "https://packagist.org/packages/discord-php/http"
             },
             "compatibility": {
@@ -54,13 +54,13 @@
         },
         "collection": {
             "release": {
-                "version": "v8.4.0",
-                "time": "2026-03-07T21:43:41+00:00",
+                "version": "v8.6.0",
+                "time": "2027-01-01T23:51:59+00:00",
                 "url": "https://packagist.org/packages/discord-php-helpers/collection"
             },
             "compatibility": {
                 "available": true,
-                "php": ">=8.4",
+                "php": ">=8.6",
                 "discordphp": null,
                 "extensions": []
             }
